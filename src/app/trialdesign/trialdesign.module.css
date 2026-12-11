@@ -1501,3 +1501,91 @@
   .footerWordmark { font-size: clamp(3.5rem, 18vw, 6rem); }
   .footerBottom { flex-wrap: wrap; }
 }
+
+/* Lavender theme: soft editorial neutrals with a plum anchor for contrast. */
+.page { background: #f1eafb; color: #352946; }
+.hero { background: linear-gradient(135deg, #fffaff 0%, #f1eafb 68%, #e5d8f4 100%); }
+.mark { background: #6d4d85; color: #fffaff; }
+.callLink { background: #fffaff; color: #503b67; }
+.menuTrigger, .menuPanel { background: #503b67; border-color: #503b67; color: #fffaff; }
+.menuKicker, .menuCurrent b, .menuPanelTop, .menuPanel a small { color: #d9c9ec; }
+.menuKicker { border-color: #bda8d2; }
+.menuPanelOpen { border-color: #9574af; box-shadow: 7px 7px 0 #d9c9ec; }
+.menuPanelTop, .menuPanel a { border-color: #765b8c; }
+.menuPanel a:hover, .menuPanel a.menuActive { background: #f2ebf9; color: #503b67; }
+.menuPanel a:hover small, .menuPanel a.menuActive small { color: #765b8c; }
+.centerNav a, .heroCopy > p { color: #503b67; }
+.centerNav a:hover, .centerNav a:focus-visible { background: #6d4d85; color: #fffaff; }
+.sideRail, .stats span, .scrollCue { color: #806994; }
+.sideRail i { background: #d9c9ec; }
+.heroResume { background: #6d4d85; color: #fffaff; }
+.heroResume:hover { background: #fffaff; color: #503b67; outline-color: #6d4d85; }
+.heroResume:focus-visible { outline-color: #6d4d85; }
+
+.about, .projects { background: #fffaff; color: #352946; }
+.aboutHeading { border-color: #e4d8ee; }
+.sectionLabel, .aboutLead, .principles b, .locationCard small { color: #806994; }
+.aboutCopy { background: #f8f3fc; border-color: #e1d3ed; }
+.aboutCopy p, .aboutCopy a, .aboutLead, .cardEyebrow, .principles > p, .toolList span, .detailsGrid a { color: #503b67; }
+.cardEyebrow::before { background: #a774b5; }
+.impactCard { background: #614675; border-color: #e1d3ed; }
+.impactCard span, .impactCard p { color: #eadff4; }
+.impactAction { border-color: #fffaff; color: #fffaff; }
+.aboutPortrait { background-color: #f0e6f7; }
+.aboutPortrait::before { background-image: radial-gradient(#c5afd8 .8px, transparent .8px); }
+.aboutPortrait span { background: #fffaff; color: #503b67; }
+.principles, .detailsGrid, .detailsGrid article { border-color: #e1d3ed; }
+.principles i { background: #6d4d85; color: #fffaff; }
+
+.capabilities { background: #f4eef9; color: #352946; }
+.capabilitiesHeading > p:first-child, .capabilitiesHeading > p:last-child, .capabilityFooter small { color: #806994; }
+.capabilitiesHeading h2, .capabilityFooter > span, .capabilityFooter p { color: #503b67; }
+.capabilityGrid { background: #6d4d85; box-shadow: 0 1.5rem 3.5rem rgba(80, 59, 103, .18); }
+.capabilityGrid article, .capabilityGrid article:nth-child(n), .capabilityGrid article:nth-child(1), .capabilityGrid article:nth-child(4), .capabilityGrid article:nth-child(6) { background: #fffaff; color: #352946; }
+.capabilityGrid article:nth-child(2), .capabilityGrid article:nth-child(5) { background: #f4edf9; }
+.capabilityLabel i, .capabilityLabel h3 { color: #503b67; }
+.capabilityGrid li { border-color: #dfd2eb; background: #fff; color: #503b67; }
+.capabilityGrid li:not(.featuredTech) svg { background: #eadff4; }
+.capabilityGrid .featuredTech { border-color: #6d4d85; background: #6d4d85; color: #fffaff; }
+.capabilityGrid li:hover { border-color: #6d4d85; }
+.capabilityGrid li:not(.featuredTech):hover { background: #6d4d85; color: #fffaff; }
+.capabilityGrid li:not(.featuredTech):hover svg { background: #fffaff; color: #503b67; }
+.capabilityGrid .featuredTech:hover { border-color: #dfd2eb; background: #fffaff; color: #503b67; }
+.capabilityFooter { border-color: #dfd2eb; }
+
+.projectsHeading > p:first-child, .projectsHeading > p:last-child, .projectTitle > span { color: #806994; }
+.projectDescription, .projectTags > span { color: #70577f; }
+.projectTags > span { border-color: #dfd2eb; }
+.projectTags svg, .projectTags i { background: #a774b5; color: #fffaff; }
+.projectLinks a { color: #503b67; }
+.projectRow:hover, .projectRow:focus, .projectRow:focus-within { background: #6d4d85; color: #fffaff; }
+.projectRow:focus-visible { outline-color: #6d4d85; }
+.projectRow:hover .projectTags > span, .projectRow:focus .projectTags > span, .projectRow:focus-within .projectTags > span { background: #6d4d85; }
+.projectRow:hover .projectTags svg, .projectRow:hover .projectTags i, .projectRow:focus .projectTags svg, .projectRow:focus .projectTags i, .projectRow:focus-within .projectTags svg, .projectRow:focus-within .projectTags i { color: #6d4d85; }
+
+.career { background: #eee5f5; color: #352946; }
+.careerHeading, .careerClosing { border-color: #d7c6e6; }
+.careerEyebrow, .careerHeading h2 > span, .careerIntro p, .careerClosing { color: #806994; }
+.contact { background: #503b67; color: #fffaff; }
+.contactTopline, .contactFacts div { border-color: #806994; }
+.contactTopline, .contactInvitation > p:not(.contactMark), .contactFacts dt { color: #d9c9ec; }
+.contactMark, .contactInvitation h2 em { color: #eadff4; }
+.emailLink { border-color: #d9c9ec; color: #fffaff; }
+.contactFacts dd { color: #fffaff; }
+.contactFormShell { background: #f7f1fb; color: #352946; }
+.formHeading p, .contactForm label, .contactSuccess small { color: #806994; }
+.contactForm input, .contactForm textarea { border-color: #c8b3d9; color: #352946; }
+.contactForm input:focus, .contactForm textarea:focus { border-color: #6d4d85; }
+.contactForm button, .contactSuccess button, .contactSuccess > a { border-color: #6d4d85; background: #6d4d85; color: #fffaff; }
+.contactForm button:hover:not(:disabled), .contactSuccess button:hover, .contactSuccess > a:hover { color: #6d4d85; }
+.contactForm input::placeholder, .contactForm textarea::placeholder { color: #9b81ae; }
+.contactSuccess > span { border-color: #6d4d85; }
+.contact a:focus-visible, .contact button:focus-visible { outline-color: #fffaff; }
+.contactForm input:focus-visible, .contactForm textarea:focus-visible { outline-color: #6d4d85; }
+.footer { background: #382943; color: #f8f1fc; }
+.footerMark { background: #eadff4; color: #503b67; }
+.footerTop > p, .footerWordmark span:last-child { color: #cdbadd; }
+.footerSocials a, .footerBottom a { color: #f8f1fc; }
+.footerSocials a:hover, .footerBottom a:hover { color: #d9c9ec; }
+.footerWordmark, .footerBottom { border-color: #74588b; }
+.footerBottom { color: #cdbadd; }

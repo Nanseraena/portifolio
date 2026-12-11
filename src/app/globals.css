@@ -15,8 +15,8 @@ html {
 body {
   min-width: 320px;
   margin: 0;
-  background: #dfe3e5;
-  color: #222;
+  background: #f4effb;
+  color: #352946;
   font-family: var(--font-space-grotesk), Arial, sans-serif;
 }
 
@@ -30,5 +30,5 @@ textarea {
 .page-gradient {
   background:
     radial-gradient(circle at top right, #ffffff 0, transparent 32rem),
-    #dfe3e5;
+    #f4effb;
 }
